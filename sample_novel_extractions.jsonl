@@ -1,0 +1,142 @@
+{"extraction_class": "场景", "extraction_text": "欧庇克莱歌剧院", "attributes": {"地点": "欧庇克莱歌剧院", "氛围": "格外热闹"}}
+{"extraction_class": "角色", "extraction_text": "芙宁娜女士", "attributes": {"特征": "神明", "性格": "跳脱"}}
+{"extraction_class": "角色", "extraction_text": "愚人众执行官公子", "attributes": {"状态": "被控制"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"状态": "习惯了这位神明跳脱的态度"}}
+{"extraction_class": "事件", "extraction_text": "愚人众执行官公子被控制", "attributes": {"影响": "芙宁娜女士借故离场"}}
+{"extraction_class": "事件", "extraction_text": "芙宁娜女士在那维莱特面前客套地托付了一阵就借故离场", "attributes": {"触发因素": "愚人众执行官公子被控制", "影响": "那维莱特处理后续事宜"}}
+{"extraction_class": "事件", "extraction_text": "谕事裁定书机在证据明显不足的情况下，依旧给出了与他的判断完全背离的裁决", "attributes": {"触发因素": "公子被控制", "影响": "引起了不少争议"}}
+{"extraction_class": "情感", "extraction_text": "引起了不少争议", "attributes": {"情感类型": "争议", "强度": "不少", "触发因素": "判罚"}}
+{"extraction_class": "角色", "extraction_text": "市民", "attributes": {"状态": "争议流传在市民之口"}}
+{"extraction_class": "角色", "extraction_text": "审判庭", "attributes": {"状态": "处理后续事宜的麻烦"}}
+{"extraction_class": "角色", "extraction_text": "芙宁娜", "attributes": {"特征": "眼线很早就关注了这位愚人众的青年才俊"}}
+{"extraction_class": "角色", "extraction_text": "克洛琳德小姐", "attributes": {"状态": "被叨扰"}}
+{"extraction_class": "事件", "extraction_text": "公子一次次叨扰自己的属下克洛琳德小姐，用一些莫名其妙的借口申请发起决斗", "attributes": {"触发因素": "公子", "影响": "克洛琳德小姐抱怨", "情感": "抱怨"}}
+{"extraction_class": "情感", "extraction_text": "克洛琳德小姐也只好对上司随口抱怨两句作罢", "attributes": {"情感类型": "抱怨", "强度": "随口", "触发因素": "公子叨扰"}}
+{"extraction_class": "角色", "extraction_text": "愣头小伙", "attributes": {"性格": "硬气"}}
+{"extraction_class": "角色", "extraction_text": "最高审判官", "attributes": {"特征": "毅然出手"}}
+{"extraction_class": "事件", "extraction_text": "最高审判官毅然出手，一击结束了这场闹剧", "attributes": {"触发因素": "避免已经有些失控的事态进一步扩大", "影响": "公子被控制", "情感": "触动"}}
+{"extraction_class": "情感", "extraction_text": "在场观众无一不被最高审判官的身手触动", "attributes": {"情感类型": "触动", "强度": "无一不", "触发因素": "最高审判官的身手"}}
+{"extraction_class": "情感", "extraction_text": "关于武力悬殊的惊诧很快被无法无天的执行官该不该被无证的裁决定罪的争执淹没", "attributes": {"情感类型": "惊诧", "强度": "很快被淹没", "触发因素": "武力悬殊"}}
+{"extraction_class": "情感", "extraction_text": "关于武力悬殊的惊诧很快被无法无天的执行官该不该被无证的裁决定罪的争执淹没", "attributes": {"情感类型": "争执", "强度": "很快被淹没", "触发因素": "判罚"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"状态": "回到沫芒宫的办公室为后面可能发生的事情做出了预案"}}
+{"extraction_class": "角色", "extraction_text": "年轻的执行官", "attributes": {"状态": "出手大闹公堂在先"}}
+{"extraction_class": "角色", "extraction_text": "旅行者", "attributes": {"特征": "好心的小姐"}}
+{"extraction_class": "事件", "extraction_text": "旅行者和公子在街头平息了一场小纷争", "attributes": {"影响": "公子还把神之眼交为对方保管"}}
+{"extraction_class": "情感", "extraction_text": "他多少还是从心底希望那位天真的女士多少能和他一样为后续可能产生的一系列麻烦做出一些考量", "attributes": {"情感类型": "希望", "强度": "多少", "触发因素": "芙宁娜女士会相当被动"}}
+{"extraction_class": "角色", "extraction_text": "芙宁娜女士", "attributes": {"特征": "天真的女士", "状态": "会相当被动"}}
+{"extraction_class": "场景", "extraction_text": "办公室", "attributes": {"地点": "沫芒宫的办公室", "氛围": "宁静", "环境": "烛火摇曳"}}
+{"extraction_class": "角色", "extraction_text": "来者", "attributes": {"特征": "爽朗的声音", "状态": "打破了办公室的宁静"}}
+{"extraction_class": "情感", "extraction_text": "爽朗的声音比起抱怨，更像是戏谑", "attributes": {"情感类型": "戏谑", "强度": "更像是", "触发因素": "给水下送来了麻烦的人物"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"状态": "并没有因为访客的闯入避嫌", "性格": "严谨"}}
+{"extraction_class": "场景", "extraction_text": "裁定书机吐出的判决和记录公子在枫丹行迹报告的卷宗之间", "attributes": {"地点": "那维莱特的办公室", "氛围": "工作", "环境": "文件堆积"}}
+{"extraction_class": "事件", "extraction_text": "未经通报就造访此地", "attributes": {"触发因素": "莱欧斯利造访", "影响": "那维莱特提问", "情感": "无"}}
+{"extraction_class": "角色", "extraction_text": "公爵阁下", "attributes": {"特征": "枫丹最不怕麻烦的人", "状态": "访客", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "克洛琳德小姐", "attributes": {"状态": "出外勤", "性格": "不介意来办公室喝茶"}}
+{"extraction_class": "事件", "extraction_text": "梅洛彼得堡的押送人员途径露景泉突遭犯人暴毙的意外", "attributes": {"触发因素": "犯人暴毙", "影响": "歌剧院出事，审判庭可能传召", "情感": "无"}}
+{"extraction_class": "事件", "extraction_text": "歌剧院里又出了这等热闹事", "attributes": {"触发因素": "歌剧院事件", "影响": "审判庭可能传召", "情感": "无"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "对待公务的态度与沫芒宫培养的复律官的做法大相径庭", "性格": "随和"}}
+{"extraction_class": "情感", "extraction_text": "让最高审判官很是受用", "attributes": {"情感类型": "满意", "强度": "强烈", "触发因素": "莱欧斯利对待公务的态度"}}
+{"extraction_class": "角色", "extraction_text": "最高审判官", "attributes": {"特征": "无", "状态": "受用", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "复律官", "attributes": {"特征": "饱读诗书", "状态": "无", "性格": "无"}}
+{"extraction_class": "场景", "extraction_text": "梅洛彼得堡", "attributes": {"地点": "地下", "氛围": "高效", "环境": "工厂"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"状态": "刚刚就职", "性格": "尊重职业和人类工作环境"}}
+{"extraction_class": "角色", "extraction_text": "沫芒宫的前辈", "attributes": {"特征": "遍历旧案", "状态": "无", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "伊美娜", "attributes": {"特征": "新人复律官", "状态": "刚刚接手梅洛彼得堡文书工作", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特大人", "attributes": {"特征": "宽容大度、用人不疑", "状态": "无", "性格": "宽容大度"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "与外貌反差极大的细致周到", "状态": "无", "性格": "细致周到"}}
+{"extraction_class": "事件", "extraction_text": "梅洛彼得堡这个地下工厂的效率和收益也在他雷厉风行的作风下稳步提升", "attributes": {"触发因素": "莱欧斯利雷厉风行的作风", "影响": "效率和收益提升", "情感": "无"}}
+{"extraction_class": "事件", "extraction_text": "数额令人咋舌的税务报告和犯人满意度测评快速打消了授勋前对于他复杂出身的风言风语", "attributes": {"触发因素": "税务报告和犯人满意度测评", "影响": "打消风言风语", "情感": "无"}}
+{"extraction_class": "角色", "extraction_text": "典狱长", "attributes": {"状态": "在一旁的沙发落座", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "公子", "attributes": {"特征": "爱挑事端的个性", "状态": "无", "性格": "爱挑事端"}}
+{"extraction_class": "角色", "extraction_text": "愚人众", "attributes": {"状态": "或许会加派人手潜入水下", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "旅行者", "attributes": {"状态": "无", "性格": "无"}}
+{"extraction_class": "角色", "extraction_text": "小小的旅伴", "attributes": {"状态": "无", "性格": "无"}}
+{"extraction_class": "事件", "extraction_text": "引荐旅行者和小小的旅伴一同前往梅洛彼得堡担任第三方调查员", "attributes": {"触发因素": "那维莱特的打算", "影响": "旅行者和小旅伴前往梅洛彼得堡", "情感": "无"}}
+{"extraction_class": "角色", "extraction_text": "守狱人", "attributes": {"状态": "默默听完后递回卷宗", "性格": "无"}}
+{"extraction_class": "情感", "extraction_text": "心里也大致有了对策", "attributes": {"情感类型": "安心", "强度": "中等", "触发因素": "听完交代"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"状态": "挑起眉毛追问", "性格": "幽默"}}
+{"extraction_class": "角色", "extraction_text": "旅行者", "attributes": {"特征": "大名鼎鼎的旅行者是各国管理者和神明都极力拉拢的对象", "状态": ""}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "担得起他的信任", "状态": "典狱长", "性格": ""}}
+{"extraction_class": "场景", "extraction_text": "枫丹的水下世界", "attributes": {"地点": "枫丹", "氛围": "", "环境": "水下世界"}}
+{"extraction_class": "事件", "extraction_text": "希望她能在你的默许下为枫丹目前的形势带来转机", "attributes": {"触发因素": "枫丹目前的形势", "影响": "带来转机", "情感": ""}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "", "状态": "紧紧地盯着最高审判官的侧脸", "性格": ""}}
+{"extraction_class": "事件", "extraction_text": "结束了关于工作的讨论", "attributes": {"触发因素": "关于工作的讨论", "影响": "讨论结束", "情感": ""}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "习惯于他人审视", "状态": "有些不自在", "性格": ""}}
+{"extraction_class": "情感", "extraction_text": "有些不自在", "attributes": {"情感类型": "不适", "强度": "轻微", "触发因素": "焦灼追踪的目光"}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利邀请那维莱特喝茶", "attributes": {"触发因素": "看到对方尚无去意，他像是想起了什么", "影响": "提出邀请", "情感": ""}}
+{"extraction_class": "场景", "extraction_text": "老地方", "attributes": {"地点": "老地方", "氛围": "", "环境": "你送的茶叶和茶具都在老地方，翘英庄的茶要搭翘英庄的水"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "", "状态": "突然打断话头，用和讨论公务时截然不同的轻柔语调发问", "性格": ""}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利询问那维莱特是否受伤", "attributes": {"触发因素": "听说他伤到你了", "影响": "改变对话方向", "情感": "关心"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "", "状态": "完全理解不了两个话题之间的关联", "性格": ""}}
+{"extraction_class": "情感", "extraction_text": "完全理解不了", "attributes": {"情感类型": "困惑", "强度": "明确", "触发因素": "莱欧斯利突然打断话头"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "", "状态": "梅洛彼得堡的主人伸手在他的右侧脸颊位置凭空画了一道", "性格": ""}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "纯粹的元素力使用者", "状态": "重新想起了邪眼中发散的电流从身侧流过的不适", "性格": ""}}
+{"extraction_class": "情感", "extraction_text": "不适", "attributes": {"情感类型": "身体不适", "强度": "明确", "触发因素": "邪眼中发散的电流从身侧流过"}}
+{"extraction_class": "事件", "extraction_text": "那位执行官伤到了你的脸", "attributes": {"触发因素": "邪眼中发散的电流", "影响": "伤到了你的脸", "情感": "不适"}}
+{"extraction_class": "角色", "extraction_text": "公子", "attributes": {"特征": "能同时驱动水元素神之眼", "状态": "", "性格": ""}}
+{"extraction_class": "场景", "extraction_text": "枫丹科学院", "attributes": {"地点": "枫丹", "氛围": "", "环境": "科学院"}}
+{"extraction_class": "场景", "extraction_text": "须弥教令院", "attributes": {"地点": "须弥", "氛围": "", "环境": "教令院"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "在外一贯游刃有余的公爵", "状态": "变得焦躁", "性格": ""}}
+{"extraction_class": "情感", "extraction_text": "焦躁", "attributes": {"情感类型": "焦虑", "强度": "少见", "触发因素": "这似乎不是莱欧斯利想要听到的答案"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "", "状态": "感觉到了一种反常", "性格": "总是秉持原则办事"}}
+{"extraction_class": "情感", "extraction_text": "感觉到了一种反常", "attributes": {"情感类型": "疑惑", "强度": "明确", "触发因素": "今天的表达"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "", "状态": "语调还是如通常一般平静", "性格": ""}}
+{"extraction_class": "情感", "extraction_text": "非常不悦", "attributes": {"情感类型": "不悦", "强度": "非常", "触发因素": "那个男人挑战和藐视枫丹法庭的行为"}}
+{"extraction_class": "事件", "extraction_text": "那个男人挑战和藐视枫丹法庭的行为", "attributes": {"触发因素": "那个男人的行为", "影响": "引起那维莱特非常不悦", "情感": "不悦"}}
+{"extraction_class": "事件", "extraction_text": "我并不是被邪眼的雷之力所伤，是不受控制的电流和我的水元素发生了反应，造成了意外的伤害", "attributes": {"触发因素": "不受控制的电流和我的水元素发生了反应", "影响": "造成了意外的伤害", "情感": ""}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "健壮的身躯上留着经年累月的伤痕", "状态": "感觉到自己的问话方式造成了这位尊贵的大人的误解,耐着性子,无奈地冷静了下来,表情随着自己的回答呈现的种种变化,摆摆手,泄气一样地婉拒,一点儿也不像要打道回府的样子,用比之前盯着他的脸更加炙热的眼神在他的身上逡巡,兀自扶额,瞠目结舌的模样,不知道这时候该说这么才不显得尴尬,只觉得脸上一阵潮红", "性格": "耐心,坚持,容易尴尬"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "尊贵,颀长挺拔的身形,厚密的白发夹着一缕水蓝,日常的严肃的五官,修长手指,雪白的肌肤,锁骨明晰的线条,几日前亲密后留下的淡青色痕迹", "状态": "坦然地回望着对方,观察着莱欧斯利的表情,暗暗觉得自己好像又没有命中靶心,垂下眼眸,顿时察觉自己的发言对于人类来说兴许有些傲慢,不由降低了声音,一抹浅浅的笑意浮上嘴角,不顾在一边兀自扶额的莱欧斯利,站起身,将沉重的外套脱下,妥善地挂在了衣架上,解下了繁复的领结,放在了已经收拾干净的办公桌上,诚恳地劝说,取下束发的饰扣,厚密的白发夹着一缕水蓝一起披散下来,日常的严肃的五官也柔和起来,松开了一丝不苟系紧的领口", "性格": "坦然,观察力强,反思,细致,幽默,体贴,珍视旧物"}}
+{"extraction_class": "情感", "extraction_text": "无奈", "attributes": {"情感类型": "无奈", "强度": "中等", "触发因素": "听完了最高审判长执教的基本元素论"}}
+{"extraction_class": "情感", "extraction_text": "困惑", "attributes": {"情感类型": "困惑", "强度": "中等", "触发因素": "莱欧斯利的表情随着自己的回答呈现的种种变化"}}
+{"extraction_class": "情感", "extraction_text": "抱歉", "attributes": {"情感类型": "歉意", "强度": "中等", "触发因素": "察觉自己的发言对于人类来说兴许有些傲慢"}}
+{"extraction_class": "情感", "extraction_text": "泄气", "attributes": {"情感类型": "泄气", "强度": "中等", "触发因素": "那维莱特提议泡茶"}}
+{"extraction_class": "情感", "extraction_text": "愉悦", "attributes": {"情感类型": "愉悦", "强度": "浅", "触发因素": "联想到错过了限量茶点而郁郁不乐的芙宁娜女士,认为莱欧斯利也是在和他“赌气”"}}
+{"extraction_class": "情感", "extraction_text": "喜爱", "attributes": {"情感类型": "喜爱", "强度": "中等", "触发因素": "百年前的料子有价难觅"}}
+{"extraction_class": "情感", "extraction_text": "震惊", "attributes": {"情感类型": "震惊", "强度": "强烈", "触发因素": "那维莱特脱下外套和领结"}}
+{"extraction_class": "情感", "extraction_text": "尴尬", "attributes": {"情感类型": "尴尬", "强度": "强烈", "触发因素": "那维莱特问“你确定不需要来一杯吗？”"}}
+{"extraction_class": "场景", "extraction_text": "办公桌", "attributes": {"地点": "不明确", "氛围": "整洁", "环境": "收拾干净"}}
+{"extraction_class": "场景", "extraction_text": "彩窗前", "attributes": {"地点": "沫芒宫", "氛围": "昏暗", "环境": "烛台倒映,镂刻着沫芒宫建筑外形的彩窗"}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利问话造成误解", "attributes": {"触发因素": "莱欧斯利的问话方式", "影响": "那维莱特误解,莱欧斯利无奈冷静", "情感": "无奈"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特察觉自己的发言对于人类来说兴许有些傲慢", "attributes": {"触发因素": "从对方的眼角和衣饰下看到了健壮的身躯上留着经年累月的伤痕", "影响": "那维莱特降低了声音并道歉", "情感": "歉意"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特脱下外套和领结", "attributes": {"触发因素": "那维莱特说“我很快就能找出你需要的证据”", "影响": "展现身体特征,莱欧斯利瞠目结舌", "情感": "轻松,震惊"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特解开束发和领口", "attributes": {"触发因素": "那维莱特进一步放松", "影响": "日常的严肃的五官也柔和起来,显露锁骨明晰的线条,依稀可见几日前亲密后留下的淡青色痕迹", "情感": "放松"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "梅洛彼得堡的主人", "状态": "耳朵嗡嗡作响，发干的嗓子尽力吞咽着，沉默", "性格": "理解那维莱特的立场，不是傻瓜，精明的男人"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "深藏不露的最高审判官，枫丹法律的最高代言人，言行无瑕，枫丹的传说，坐镇枫丹审判庭几百年的至高之人，身心皆坦荡，纯澈如水的紫色双眸，为实现水神理想而生的造物，至纯", "状态": "喟叹一声，逐步走近，继续着手上的动作", "性格": "风平浪静的解释，优雅的节奏"}}
+{"extraction_class": "情感", "extraction_text": "只觉得耳朵嗡嗡作响", "attributes": {"情感类型": "震惊", "强度": "强烈", "触发因素": "那维莱特的解释"}}
+{"extraction_class": "情感", "extraction_text": "抑制不住被带有罪恶感的背德欲望驱使", "attributes": {"情感类型": "欲望与罪恶感交织", "强度": "强烈", "触发因素": "面对身心皆坦荡的那维莱特"}}
+{"extraction_class": "情感", "extraction_text": "愈发感觉自己命中属于梅洛彼得堡", "attributes": {"情感类型": "归属感", "强度": "强烈", "触发因素": "带着水上的余温回到水下"}}
+{"extraction_class": "情感", "extraction_text": "精明的男人在欲望餍足后的间隙总是这么问自己", "attributes": {"情感类型": "怀疑", "强度": "中等", "触发因素": "欲望餍足后的间隙"}}
+{"extraction_class": "情感", "extraction_text": "一切怀疑在与那双纯澈如水的紫色双眸对视时烟消云散", "attributes": {"情感类型": "释然与信任", "强度": "强烈", "触发因素": "与那双纯澈如水的紫色双眸对视"}}
+{"extraction_class": "情感", "extraction_text": "每一下都像是砸在莱欧斯利的心里", "attributes": {"情感类型": "紧张与心动", "强度": "强烈", "触发因素": "妥善保养的鞋跟落在地板上的回响"}}
+{"extraction_class": "场景", "extraction_text": "昏暗的光线下", "attributes": {"地点": "深夜空荡的房间", "氛围": "暧昧，紧张", "环境": "地板，沙发"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特并不知道自己风平浪静的解释已经在无形中成为一柄致命的武器，给予梅洛彼得堡的主人一记重击", "attributes": {"触发因素": "那维莱特的解释", "影响": "给予梅洛彼得堡的主人一记重击", "情感": "莱欧斯利感到震惊和不适"}}
+{"extraction_class": "事件", "extraction_text": "与那维莱特共度的不知多少个夜晚", "attributes": {"触发因素": "“对公爵卓越贡献的私人回馈”", "影响": "莱欧斯利感觉自己命中属于梅洛彼得堡，全身心投入工作，成了他与某人秘密相亲的见证", "情感": "带有罪恶感的背德欲望"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特逐步走近，用一种优雅的节奏继续着手上的动作", "attributes": {"触发因素": "莱欧斯利的沉默（被那维莱特误解为不满）", "影响": "缎面背心落在沙发上，接着是衬衫，莱欧斯利的手指逐渐感受到了越来越贴身的衣物上不断上升的体温", "情感": "紧张，心动"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "在不那么健全的环境中成长出的健全（或许可以算出类拔萃般健全的）人类男性", "状态": "清醒地知道", "性格": "健全"}}
+{"extraction_class": "角色", "extraction_text": "那维莱特", "attributes": {"特征": "最高审判官", "状态": "上身赤裸", "性格": "不理解"}}
+{"extraction_class": "情感", "extraction_text": "这可不妙，非常不妙。", "attributes": {"情感类型": "担忧", "强度": "强烈", "触发因素": "那维莱特展示某种证据"}}
+{"extraction_class": "情感", "extraction_text": "这种事情未免太过火。", "attributes": {"情感类型": "不适", "强度": "强烈", "触发因素": "那维莱特展示身体痕迹"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特眼中，或许真的只是在展示某种证据。", "attributes": {"触发因素": "那维莱特的目的", "影响": "莱欧斯利感到不适", "情感": "莱欧斯利的不解"}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利站起身一把握住了腰间解开腰带的手", "attributes": {"触发因素": "那维莱特解腰带的动作", "影响": "阻止那维莱特", "情感": "莱欧斯利的急切"}}
+{"extraction_class": "事件", "extraction_text": "用尽全身力气要和上身赤裸的那维莱特对上眼神。", "attributes": {"触发因素": "莱欧斯利试图沟通", "影响": "试图控制局面", "情感": "莱欧斯利的决心"}}
+{"extraction_class": "情感", "extraction_text": "我明白了，我全明白了。", "attributes": {"情感类型": "妥协", "强度": "强烈", "触发因素": "试图结束尴尬局面"}}
+{"extraction_class": "情感", "extraction_text": "莱欧斯利一时不知道眼神往哪里看，恨不得马上跳进梅洛彼得堡的禁闭室。", "attributes": {"情感类型": "尴尬", "强度": "强烈", "触发因素": "那维莱特的话语和行为"}}
+{"extraction_class": "情感", "extraction_text": "你这样下去会让我犯错的。", "attributes": {"情感类型": "警告", "强度": "强烈", "触发因素": "那维莱特的诱惑"}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利双手托住那维莱特挺翘的臀部，生怕熨烫服帖的裤子随时掉下来。", "attributes": {"触发因素": "担心那维莱特裤子掉落", "影响": "身体接触，加剧暧昧", "情感": "莱欧斯利的紧张"}}
+{"extraction_class": "情感", "extraction_text": "我还以为是我的流程出现了错误。", "attributes": {"情感类型": "困惑", "强度": "中等", "触发因素": "莱欧斯利的反应"}}
+{"extraction_class": "事件", "extraction_text": "那维莱特摊摊手", "attributes": {"触发因素": "莱欧斯利的言语", "影响": "裤子无人管", "情感": "那维莱特的无所谓"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "精明的典狱长", "状态": "失去方向", "性格": "精明"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "老谋深算的公爵", "状态": "揽起对方的腰", "性格": "老谋深算"}}
+{"extraction_class": "事件", "extraction_text": "莱欧斯利一手揽起对方的腰，一手解下身后的外套披在那维莱特肩上。", "attributes": {"触发因素": "莱欧斯利试图控制局面", "影响": "遮盖那维莱特的身体", "情感": "莱欧斯利的自制"}}
+{"extraction_class": "情感", "extraction_text": "希望你能原谅。", "attributes": {"情感类型": "歉意", "强度": "中等", "触发因素": "莱欧斯利的请求"}}
+{"extraction_class": "情感", "extraction_text": "都说了你不用对我感到亏欠，从那时起就不用。", "attributes": {"情感类型": "宽慰", "强度": "强烈", "触发因素": "那维莱特的道歉"}}
+{"extraction_class": "情感", "extraction_text": "我并不在乎别人对我的看法。", "attributes": {"情感类型": "超然", "强度": "强烈", "触发因素": "莱欧斯利的话"}}
+{"extraction_class": "情感", "extraction_text": "我在乎你，那维莱特，我在乎你更甚于我自己。", "attributes": {"情感类型": "深情", "强度": "强烈", "触发因素": "那维莱特的冷淡"}}
+{"extraction_class": "情感", "extraction_text": "我甚至不知道自己从什么时候开始会在和你独处的时候变得混账起来。", "attributes": {"情感类型": "自我反思", "强度": "中等", "触发因素": "与那维莱特相处时的行为变化"}}
+{"extraction_class": "情感", "extraction_text": "抱歉……如果与我相处只让你平添痛苦。", "attributes": {"情感类型": "歉意", "强度": "中等", "触发因素": "莱欧斯利说自己“变得混账”"}}
+{"extraction_class": "情感", "extraction_text": "莱欧斯利灵敏地感觉到怀里的人不由自主缩了缩。", "attributes": {"情感类型": "害羞", "强度": "中等", "触发因素": "莱欧斯利的深情告白"}}
+{"extraction_class": "情感", "extraction_text": "好嘛，全绕回去了。", "attributes": {"情感类型": "无奈", "强度": "中等", "触发因素": "那维莱特的反应"}}
+{"extraction_class": "情感", "extraction_text": "你最好是真的不理解，你到底是何方神圣呢？", "attributes": {"情感类型": "困惑", "强度": "强烈", "触发因素": "那维莱特的“不解风情”"}}
+{"extraction_class": "角色", "extraction_text": "莱欧斯利", "attributes": {"特征": "词穷的守狱犬", "状态": "词穷", "性格": "坚定"}}
+{"extraction_class": "事件", "extraction_text": "词穷的守狱犬轻轻托起了让他怎么都琢磨不清的脑袋，坚定地吻了下去。", "attributes": {"触发因素": "莱欧斯利无法用言语表达", "影响": "亲吻，关系进一步发展", "情感": "莱欧斯利的深情"}}
+{"extraction_class": "场景", "extraction_text": "两人独处的空间", "attributes": {"地点": "未提及", "氛围": "紧张，暧昧，尴尬，亲密", "环境": "未提及"}}
